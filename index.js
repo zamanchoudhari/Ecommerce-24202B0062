@@ -21,14 +21,14 @@ app.use("/api/products", require("./routes/productRoutes"));
 app.use("/api/cart", require("./routes/cartRoutes"));
 app.use("/api/orders", require("./routes/orderRoutes"));
 
-console.log("Before product routes");
+
 
 app.use("/api/products", (req, res, next) => {
   console.log("Product route hit");
   next();
 });
 
-console.log("After product routes");
+
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
